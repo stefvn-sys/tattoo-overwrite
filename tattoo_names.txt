@@ -1,0 +1,828 @@
+014E455E 
+0274B368 
+0366C929 
+06EFA773 
+09E8AD42 
+0DE8325E 
+0FE089E9 
+10DD7BDB 
+137F69C0 
+216DED8C 
+2A2657A0 
+2B721DD4 
+2DE69034 
+312FFBF3 
+3A811293 
+3D0F4686 
+3EC75579 
+421FEA33 
+44AD5A70 
+4971D02C 
+4D2BED10 
+4D7DF343 
+4DA591EC 
+4F94B655 
+51BB49E0 
+52D75C2E 
+555B89FF 
+575131F5 
+5B2AB04D 
+5B2CBD63 
+5FE874FE 
+6104EE28 
+63D05DE5 
+64E9CE3F 
+651074D4 
+677C9AAF 
+6895E868 
+68FBD901 
+69A2F0D6 
+69AC77AA 
+6AE0CFB9 
+73981147 
+743B7D7D 
+77EC6679 
+7C3BCEBB 
+7D48D20F 
+7DE32023 
+7F7D4848 
+83FAAE71 
+85B1037C 
+85E73362 
+861082FA 
+862F3499 
+88926A60 
+8B696D16 
+8DA6A7F3 
+90075CFA 
+914A067E 
+936684B4 
+94B1D0F7 
+97AFF64E 
+986AC71D 
+98A6483A 
+98CA1281 
+9C22C26C 
+9C3008DC 
+9D3BDEC8 
+9EC0A5E8 
+9EE734DB 
+9F890BF4 
+A2B2ADC3 
+A57BCF66 
+AAFB7A47 
+AB53B5D7 
+ABBB2458 
+ACA8D05E 
+AD25F996 
+ADDBD1AB 
+B15DA55D 
+B43B1D65 
+B7134F13 
+B9105150 
+BC4AAFF7 
+BEE973C6 
+BF2B17C7 
+C0E7AD57 
+C1393F5D 
+C2C3BA76 
+C89F26F9 
+CBBF8833 
+CE36D9C4 
+CF4CFA33 
+D244D2A1 
+D3E4CE11 
+D443BAE2 
+D4444E29 
+D558E750 
+D60E4B04 
+D74B5511 
+D96B5023 
+D9EB8871 
+D9FA7D43 
+DA04D90D 
+DA90546A 
+DCC5A958 
+DCE7F460 
+DE8A62B5 
+E35D71B3 
+E7EFBA04 
+E9A61F04 
+EC322CFE 
+F4FB41E2 
+F6E605B1 
+F7A709F8 
+F80A9E94 
+F95B8C2F 
+F95E0B23 
+FC49F8A5 
+FE87A162 
+67A18B64 A Call To Adventure
+B18CFC9A Abstract Line
+DA40D3D4 Ad Astra Per Aspera
+E5713183 Adventurer Patchwork
+8C19CF91 Afortunada
+095F2DE5 Against All Odds
+2B8F7245 Against All Odds
+322D7907 Aim and Fire
+4A6C9347 Alligator
+57581772 Amphiptere
+63C5F467 Ancient Statue
+BBF59FD3 And The Next
+7BB27B5B Anime Girl
+A7A72C36 Baby Tomas
+573121BC Barbed Rose
+E86DCCEE Barbed Wire Skull
+B36F0089 Barracuda
+DF069D18 Bat Woman
+53055EF5 Battle Royale
+E759D275 Beach Pinup
+CC7416B3 Beast
+FDB554F1 Beauty
+95BA96A9 Bed of Roses
+8C74F558 Bejeweled Mace
+471B5C4C Bendecida
+944852E3 Birds of a Feather Patchwork
+C117B038 Bitch Goddess
+3690F1F2 Blood, Sweat, and Fears
+4EA24B17 Blooming Floral
+91600F0F Blooming Rifle
+B371015E Blossoming Portrait
+35E91CDE Blossoming Snake
+3AEF1EA1 Blowing Smoke
+D53EA8F9 Born To This
+8D2634F2 Boxer & Rose
+7A742763 Brothers
+7E3A4969 Bubblegum Power
+0E9BF06C Bubblegum Sidekicks
+9B42FC5F Budding Mandala
+FCEFEEBF Budding Rose
+04ED641E Buena Suerte, Mala Suerte
+438B13DD Bunching Floral
+76E451A0 Bunny Girl
+074691BC Butterfly Floral
+18A6B84D Butterfly Lady
+BA4562E9 Butterfly Lady
+50D1A0CB Butterfly Portrait
+C167DE84 Candled Skull
+F1AB0542 Cannonball
+5C7EBE78 Cardinal Snake
+756A3F01 Celestial Flowers
+6F408173 Ceremonial Mandala
+47B76859 Chained Beauty
+01B8431E Chained Three-Eyed Dog
+9F14879F Charm Chain
+B107985E Cheek to Cheek
+9FFA34C3 Cherry Skulls
+3B03E6C3 Cherub
+7BB74B14 Cherub & Masks
+C3226A49 Cherub Soldier
+E428623E Chrome Charm Chain
+A8397FAD Chrome Devil Heart
+E18CD810 Chrome Reaper
+7E57313A Circles of Hell Demon Boss
+C30EDD03 Circles of Hell Demon Boss
+A31BDF47 Circling Mandala
+1626F86A City Lady
+90B10C00 Cloudy Eye
+E1F7C868 Cobra & Skull
+49A42592 Cogwheel Mandala
+F6D91D40 Collared Dog
+964E87C0 Alligator (Colored)
+07D29494 Anchor (Colored)
+4096EF86 Angel Wings (Colored)
+5255F792 Barbed Wire (Colored)
+68C6D000 Barbed Wire (Colored)
+76561BE0 Bow (Colored)
+68E9182D Boxer (Colored)
+3B95C06B Bulldog (Colored)
+4185261F Butterfly (Colored)
+F05B36E5 Butterfly Dagger (Colored)
+6E086A46 Celestial (Colored)
+22F3EC5E Cherries (Colored)
+C59E596A Cherry Blossoms & Clouds (Colored)
+0E5568F5 Cherub (Colored)
+5C7532C3 Chrysanthemum (Colored)
+E80D5518 Cobra (Colored)
+443CD0C1 Crane (Colored)
+D5BDA4AA Dagger (Colored)
+19393658 Dagger Through Hearts (Colored)
+B28E41A5 Diamond (Colored)
+80C18D95 Dollar Sign (Colored)
+70120709 Dolphin (Colored)
+2FDC6715 Dotted Fan (Colored)
+76568A8F Dragonfly (Colored)
+FE17F8A4 Drama Masks (Colored)
+D874BE51 Eagle (Colored)
+629ECF2A Eagle & Snake (Colored)
+9BE5EBCD Eastern Dragon (Colored)
+A0F0D879 Eastern Dragon (Colored)
+DC474397 Embellished Design (Colored)
+6A260E5D Embellished Line (Colored)
+285EF9CC Feather (Colored)
+5F0F2930 Fire (Colored)
+AE661BC6 Flail (Colored)
+213FF7C6 Flames (Colored)
+539303B2 Flaming 8-Ball (Colored)
+E0674B77 Flaming Dice (Colored)
+76C3156A Flaming Torch (Colored)
+009AF4D0 Flower (Colored)
+5B396320 Four Suits (Colored)
+16977595 Gentleman Skull (Colored)
+515B6E97 Gorilla (Colored)
+A4AB9D36 Hammerhead Shark (Colored)
+B7795155 Hannya Mask (Colored)
+E25D1C79 Hooked Fish (Colored)
+318C5A7D Irezumi Waves (Colored)
+957580F5 Leaves (Colored)
+A0AF7E08 Liberty City (Colored)
+023CB8C1 Lips (Colored)
+B796B8CC Lotus (Colored)
+7FBEE292 Man's Ruin (Colored)
+075EB3A2 Martini (Colored)
+B316B30F Ornamental (Colored)
+D7D5E850 Ornate Line (Colored)
+F420BE98 Ornate Symbol (Colored)
+7EF9C3A4 Palm Tree (Colored)
+73BF50CD Panther (Colored)
+FFC3F843 Paradise (Colored)
+26738173 Parrot (Colored)
+1B4B89D4 Patriot Beer (Colored)
+C8639692 Peacock (Colored)
+8A9290C3 Reaper & Raven (Colored)
+16AA589B Reaper Head (Colored)
+BF476E82 Rose (Colored)
+FB7850E1 Rose (Colored)
+CDF66351 Rose & Dagger (Colored)
+05D775B1 Sad Jester (Colored)
+03025214 Sailor Knot (Colored)
+7D5EAA53 Sakura Branch (Colored)
+2DE7915B Scorpion (Colored)
+F19BCDC8 Scorpion (Colored)
+36D983ED Scythe (Colored)
+14491965 Seahorse (Colored)
+DC6CD1FC Ship & Anchor (Colored)
+66C6C720 Sin Miedo (Colored)
+A3F2CCA3 Siren (Colored)
+0EA92D24 Skull & Crossbones (Colored)
+7C124C61 Skull & Crossbones (Colored)
+36A492F0 Snake (Colored)
+635A4B4C Snake (Colored)
+A28FBBB7 Sparkles (Colored)
+77043472 Spider (Colored)
+774D4C53 Spider (Colored)
+980BAAFB Stars (Colored)
+4BFEE705 Swallow (Colored)
+2DCA0E79 Tiger (Colored)
+FF9B207A Tribal (Colored)
+535F0BED Tribal Butterfly (Colored)
+3B22EB37 Twin Tigers (Colored)
+98AC8891 Vice (Colored)
+DEBC90AF Winged Skull (Colored)
+933EB7B1 Wolf (Colored)
+F2FB1FC8 Wreath (Colored)
+A26FB44D Combat Knife
+7090A260 Come Back
+84FBD745 Corruption Patchwork
+C1B71F78 Cosmic Floral
+6DEF4E28 Cowboy
+3B162313 Cowgirl
+1D164075 Crazy Young Minds Break
+28636D7E Crime of Passion
+B096B24C Crying Eyes
+46D9A389 Crying Jester
+FC4FC011 Crystal Pendant
+8468E81D Cuts Like a Knife
+2FD7BD5D Cyber Glyph Butterfly
+0378E43C Cyber Glyph Gunner
+48631FE8 Daddy
+845C2242 Dancing with Death
+E9091B32 Dancing with Death Patchwork
+601D0426 Dangerous Love Patchwork
+ADA8E5B6 Danse Macabre
+6928E685 Death Before Dishonor
+40883EDD Death Not Today
+7C3754AE Death To Innocence Patchwork
+905DCB44 Death's Embrace
+BA599BD4 Death's Gamble
+2B0C88A7 Death's Head
+B73C7141 Death's Maiden
+468D2A45 Deathlock Patchwork
+F2CB395B Deathly Delights
+A6A32FA2 Deathly Duo
+2F55FE3E Deathly Weapons
+3B980BDA Decorative Pistols
+213E2D8D Demise of Venus
+72FA96F0 Demon Biker
+C96E3DF0 Demon Knight
+F82B5BF7 Demon Knight
+3967F6CA Demoness
+4403B1D5 Demoness
+7F72B2A2 Dicing with Death Patchwork
+CA82B5A5 Dollar Rose
+7B5DF603 Don't Be Picky 'Pretty'
+75AD0958 Don't Be Picky 'Thorns'
+CBB7F24F Double Dollars
+C8DC5A8B Draconic Three-Eyed Dog
+80D2DC0E Dragon's Sacrifice
+89963F0C Drama Masks & Dice
+2B8C91BB Dual Hearts
+A8AB46F2 Dual Morality
+156E44D1 Duality Patchwork
+DCDDCFEE Duval
+06C55C6C Embellished Dollar Sign
+2D36F97E Enamored Wolf
+8CFED095 Endless Anarchy
+F9551EB8 Every Sinner, Every Saint
+E38A4011 Exotic Orchids
+14013AF3 Exploder
+E8519FEC Exploder
+8208F109 Eye of the Beholder
+ABAAB0C7 Fairy Pinup
+7E6631CB Family
+63D9C43E Family Web
+EB8021CF Fatalitas
+C993D742 Feline Warriors
+DBBBC476 Female Assassin
+B0D11D55 Female Reaper
+71E06A98 Female Soldier
+90B4A3BF Female Warriors
+6A2B793F Fight Like a Girl
+2C5831D5 Fighting Panthers
+7C6853B2 Film Noir Beauty
+1A63FCE2 Fire Clover
+20EEFF4C Fire-Breathing Dragon
+75A2B66E Five-Flower Bunch
+42A59AE2 Five-Flower Chain
+2883B2C5 Flame Dagger Patchwork
+CC33657F Flaming Hot Rod
+AA25DC02 Flaming Panther
+FDED40BF Flaming Patchwork
+9C36603A Flaming Tiger
+A88EFFFB Floral Mandala
+FB5FC5C0 Floral Vine
+BB83F027 Flower Dragon
+0ED5FDE4 Flower Line
+41236719 Flowering Blackout
+2B753A33 Flowering Skulls
+102E3DBE Flyin' Brian
+DDDD591D Flyin' Brian
+88824BB6 Flying Tiger
+F819595B Folklore Frog Patchwork
+EBA8FA2B Four-Flower Chain
+A6B8AF97 Gambler Patchwork
+B52F4773 Garden of Eden
+1DB2E362 Gator Girl
+B9B7B35B Geisha
+21219C0D Geometric Line
+BD7B1352 Geometric Mandala
+1650852D Giddy Up
+E6789D36 Gilded Dagger
+95E2F56A Gilded Mandala
+D1E8E599 Global Reaper
+9910906E Go To Hell Patchwork
+00694392 Goldfish & Koi
+D6291C7B Good Girls & Bad Girls
+7AA5CEE6 Gorilla King
+E11AFEE6 Gothic Joyride
+41CDF75C Grassrivers Gator
+0B405A7C Griffin Range Adept
+1D4DFE97 Griffin Range Adept
+7DAC9887 Griffin Range Adept
+EC72CE08 Grim Monkey
+3CB1306E Gunner Girls Patchwork
+941DB31F Hand of Fate
+C324FEBA Happy Daze
+2E85DBF0 Heart Switchblade
+28318D32 Hello, Old Friend
+C00B0B62 Hey, Man
+71FDCF1B Hibiscus
+B03CD2DD Hidden Sorrow
+7E562568 Hold Fast
+9B415F3E Hold Steady
+051361F0 Honor Among Thieves
+AF20C631 Horned Dragon
+77D07D9A Hungry Eye
+32BC030E Husky Girl
+42D1E071 I'll Bleed After You
+2155045D Impaled Snake
+984D8FE6 Imperfect Match
+0D478648 In Case of Doubt, Attack
+2937FA56 In This Life
+940C1071 Island Vices
+ABF688FB J
+876B0142 J Script
+48D1DF6B Japanese Blooms
+33A89AE9 Kaleidoscope Mandala
+791FE57E Kissing Bench
+84E32938 Koi
+F36C145D L Script
+C2580147 La Elegancia
+CF36961F Layered Mandala
+B201A774 Leafy Flower
+51043721 Leafy Rose
+894EC6F9 Left Fire Swallow
+4567FE18 Leonida Gator
+97FB82BD Let It Ride
+2BF2CD45 Liberty Or Death
+1086A4E8 Life & Death Patchwork
+EA34756C Life is My Enemy Patchwork
+FEDC4781 Life Sentence
+A38EE84F Light 'Em Up
+EA218CF3 Liquor is Quicker
+3C8DF840 Little Devil
+09B5D153 Live Every Day
+8EE7147F Live Fast Patchwork
+9A27E503 Loaded Dice
+643D2700 Lollipop
+4C22F5F4 Lotus Pillar
+BDA7CD33 Love At First Bite
+6E3313DB Love Cuts Patchwork
+081DDE99 Love is Thicker Than Blood
+3245C896 Love Me Nots
+9744FA41 Love Me Nots
+FD092E82 Love Will Be There
+13852C62 Lovely Butterfly
+66CCE573 Lucia
+6147DA6F Lucky Bird
+F8C949EC Lucky Horseshoe
+9EB4BA41 Macabre Portrait
+7973293D Machete Flower
+ED4842EA Mahi Mahi
+16EE21D2 Maiden Mandala
+07C20C0B Make It Rain
+F3187C1C Mami
+0E26986B Man's Ruin
+2AA95170 Man's Ruin
+3C67F4ED Man's Ruin
+29220527 Mandala Blackout
+33B35372 Maneki-neko
+24D1F165 Manhunt
+A5ACB241 Martha & Lyle
+DFAB263D Martha & Lyle
+6273DE8A Masked Portrait
+0539D7B1 Matador
+0499CCE3 Medusa
+1D2561B9 Medusa's Gaze
+77971A2F Menpo & Katanas
+86C2B547 Mermaid
+73B05467 Merman
+45D359AF Metamorphosis
+04465CE7 Mia
+8501B4CC Military Knife Pinup
+D52E8E5E Mirrored Divine
+39612BBD Momentos de Suerte
+E56EA1AE Mors Ab Alto
+2B57BBA7 Mother's Nature
+A49ECD22 Mother's Nature
+95D3204A Musical Mori
+1E7733B6 Mutant
+45557246 Mythic Patchwork
+4CE3BFE6 Nautical Journey
+4C20A301 Nefertiti
+E58902FB New Beginnings Patchwork
+739E29A9 Ni Permiso, Ni Perdon
+EC8C860D Night Mandala
+C6C596F5 No Risk, No Reward
+3E7D1109 Not Everything That Glitters
+77841355 Occult Patchwork
+38379935 One Last Kiss
+E77A393F Open Heart
+6AD448AE Orca
+792E6562 Orca
+FE99D855 Alligator (Outline)
+1E61AB1C Angel Wings (Outline)
+862D8ACD Barbed Wire (Outline)
+ECE9ACBB Barbed Wire (Outline)
+487E402D Bow (Outline)
+8B1E5C97 Boxer (Outline)
+28191972 Bulldog (Outline)
+2D1E7D52 Butterfly (Outline)
+D5E901F5 Butterfly Dagger (Outline)
+3A818339 Celestial (Outline)
+08683747 Cherries (Outline)
+E11A1061 Cherry Blossoms & Clouds (Outline)
+2CB625BA Cherub (Outline)
+7800E9DA Chrysanthemum (Outline)
+2780D3FA Cobra (Outline)
+BABE3DBA Crane (Outline)
+8BEF110E Dagger (Outline)
+355FEEA5 Dagger Through Hearts (Outline)
+9F099A9C Diamond (Outline)
+34F8BFDE Do It Anyway (Outline)
+67215A51 Dollar Sign (Outline)
+916CC9BE Dolphin (Outline)
+DB3F3DDC Dotted Fan (Outline)
+52E0C3A4 Dragonfly (Outline)
+8C5C952B Drama Masks (Outline)
+1D0AC77C Eagle (Outline)
+47F299D2 Eagle & Snake (Outline)
+7D551142 Eastern Dragon (Outline)
+A66A80E2 Eastern Dragon (Outline)
+7CC9849D Embellished Design (Outline)
+C6CB47B6 Embellished Line (Outline)
+7535B8E4 Fast Life (Outline)
+037E300B Feather (Outline)
+BC7563FB Fire (Outline)
+8919512D Flail (Outline)
+04DB3EFD Flames (Outline)
+3F335B1B Flaming 8-Ball (Outline)
+440392AE Flaming Dice (Outline)
+9B18DE15 Flaming Torch (Outline)
+DFB9B30E Flower (Outline)
+2EEC8A83 Four Suits (Outline)
+7CCE4201 Gentleman Skull (Outline)
+EC4B2478 Gorilla (Outline)
+C08754ED Hammerhead Shark (Outline)
+9BB799EA Hannya Mask (Outline)
+C8D4E969 Hooked Fish (Outline)
+FAF7ED59 Irezumi Waves (Outline)
+8726645B Leaves (Outline)
+7C24B4F3 Liberty City (Outline)
+F837BF7B Life's a Gamble (Outline)
+DB0BFFB6 Lotus (Outline)
+6C4B3BAB Man's Ruin (Outline)
+34058D07 Martini (Outline)
+AF0FC2F3 Nails (Outline)
+E4AAAE20 Nautical Star (Outline)
+D6997A14 Ornamental (Outline)
+745AA15B Ornate Line (Outline)
+36B1C3B5 Ornate Symbol (Outline)
+226E8A8F Palm Tree (Outline)
+7959DBFE Panther (Outline)
+9DE7B48C Paradise (Outline)
+4B104AAC Parrot (Outline)
+71CAB6D5 Patriot Beer (Outline)
+ECAD5F25 Peacock (Outline)
+32EFE17B Reaper & Raven (Outline)
+AB3501B2 Reaper Head (Outline)
+FD639D5A Relentless Script (Outline)
+0925823D Rose (Outline)
+D4D80399 Rose (Outline)
+78593818 Rose & Dagger (Outline)
+B459D2F3 Sad Jester (Outline)
+3B72C2F0 Sailor Knot (Outline)
+1681DC8F Sakura Branch (Outline)
+1AF9A087 Scorpion (Outline)
+516A5860 Scorpion (Outline)
+748B7F50 Scythe (Outline)
+860AFCEB Seahorse (Outline)
+6FE778EF Ship & Anchor (Outline)
+4A020D97 Sin Miedo (Outline)
+7743F346 Siren (Outline)
+7D85FB29 Skeleton Hand (Outline)
+1828048E Skull & Crossbones (Outline)
+3253F479 Skull & Crossbones (Outline)
+8CD09E38 Snake (Outline)
+A4FDEF91 Snake (Outline)
+B56B616E Sparkles (Outline)
+6D7538A3 Spider (Outline)
+97BAF5DF Spider (Outline)
+1AE720C5 Spider Web (Outline)
+27CFCA85 Stars (Outline)
+20989039 Swallow (Outline)
+C8F2381A Sword (Outline)
+4A2EC742 Tiger (Outline)
+E293E674 Tribal (Outline)
+7C015D31 Tribal Butterfly (Outline)
+CF57939E Twin Tigers (Outline)
+B5B742A6 Vice (Outline)
+3C18CB66 Winged Skull (Outline)
+B6CD7ECE Wolf (Outline)
+331E200D Wreath (Outline)
+384FF72E Panther Head
+4BDCA910 Papacito Patchwork
+8626443F Pastoral Skull
+5D2EADAC Petal Mandala
+F783DB3C Pharaoh's Horses
+10F874C7 Pierced Torso
+F53B04B7 Pirate's Voyage
+4D17A931 Play It Koi
+56583771 Play It Koi
+871D1C92 Poison Patchwork
+4AE56C89 Pole Dance Macabre
+F8012577 Pool / 8 Ball
+858C48D5 Pool Reaper
+2FA07E25 Pop Trio
+087F0169 Por Mi Familia Me Sacrificare
+6E12F920 Pride & Protection
+2348B0DF Princess Robot Bubblegum
+9A709B8D Quartet Mandala
+27AEEB44 Queen of Thorns
+84B421FF Rabid Wolf
+67071AA5 Ratface & Wokester
+46B9DDB4 Ratface Salute
+09384329 Reaper with Peacock
+4D3A1317 Reaper's Best Friend
+B1D1228D Reaper's Finger
+9379C715 Rearing Cobra
+7CB638D3 Rebellious Biker
+763E5D73 Reckless Crane
+D5D5EF33 Relentless
+C8D1E2AA Right Fire Swallow
+2179CF81 Romantic Lady
+BFA01CB4 Rose Garden
+C4400756 Rustic Patchwork
+35BE83CA Samurai Sword
+B56AE761 Say Sorry, Be Nice
+DCD36259 Scorpion & Skull
+B906F9F2 Seafarer Patchwork
+8191AD9E Seraph
+AC42753E Shackled Rose
+B0CEBCC0 Alligator (Shaded)
+2E594B0B Angel Wings (Shaded)
+4024532F Barbed Wire (Shaded)
+5F17BCA2 Barbed Wire (Shaded)
+66BA7CA5 Bow (Shaded)
+7B2ABCB0 Boxer (Shaded)
+95CAF4D4 Bulldog (Shaded)
+FB5899C7 Butterfly (Shaded)
+47216470 Butterfly Dagger (Shaded)
+2B05E43E Celestial (Shaded)
+F64192FA Cherries (Shaded)
+D3E475F6 Cherry Blossoms & Clouds (Shaded)
+566D7928 Cherub (Shaded)
+4E39964C Chrysanthemum (Shaded)
+D9D2389E Cobra (Shaded)
+35FD3442 Crane (Shaded)
+9E99B663 Dagger (Shaded)
+EAA1D92A Dagger Through Hearts (Shaded)
+E8E8AE61 Diamond (Shaded)
+9511B635 Dollar Sign (Shaded)
+A2A76C33 Dolphin (Shaded)
+1E1DC398 Dotted Fan (Shaded)
+A82B6E38 Dragonfly (Shaded)
+D34FA314 Drama Masks (Shaded)
+C34A93FD Eagle (Shaded)
+B9C3FD77 Eagle & Snake (Shaded)
+89AFC761 Eastern Dragon (Shaded)
+932A3CEC Eastern Dragon (Shaded)
+B208EF1B Embellished Design (Shaded)
+78D8ABC2 Embellished Line (Shaded)
+B9D49CB9 Feather (Shaded)
+ACB2C476 Fire (Shaded)
+9C22F740 Flail (Shaded)
+BA972A76 Flames (Shaded)
+517FFFB4 Flaming 8-Ball (Shaded)
+90AB2C00 Flaming Dice (Shaded)
+886638B0 Flaming Torch (Shaded)
+D1FC1793 Flower (Shaded)
+40CB2E40 Four Suits (Shaded)
+A4541110 Gentleman Skull (Shaded)
+230011E1 Gorilla (Shaded)
+EE273028 Hammerhead Shark (Shaded)
+AC0E3A97 Hannya Mask (Shaded)
+F045B84A Hooked Fish (Shaded)
+438EFE82 Irezumi Waves (Shaded)
+0703E410 Leaves (Shaded)
+8F06DAB7 Liberty City (Shaded)
+0D7D648C Lotus (Shaded)
+5D789E06 Man's Ruin (Shaded)
+5645D187 Martini (Shaded)
+D3800BD3 Nails (Shaded)
+5632912E Nautical Star (Shaded)
+A3BF1460 Ornamental (Shaded)
+869C45DE Ornate Line (Shaded)
+47F36638 Ornate Symbol (Shaded)
+90D5675B Palm Tree (Shaded)
+8531F3B2 Panther (Shaded)
+8BAA1011 Paradise (Shaded)
+F15A973E Parrot (Shaded)
+638C9A59 Patriot Beer (Shaded)
+D3BBAD42 Peacock (Shaded)
+24F54586 Reaper & Raven (Shaded)
+E05F6C06 Reaper Head (Shaded)
+02A95F3B Rose (Shaded)
+F76B5ECD Rose (Shaded)
+8AC4DCEF Rose & Dagger (Shaded)
+F79C593B Sad Jester (Shaded)
+1537F67F Sailor Knot (Shaded)
+012EB1E9 Sakura Branch (Shaded)
+63B8FCFD Scorpion (Shaded)
+FF5B6947 Scorpion (Shaded)
+44FC2032 Scythe (Shaded)
+93C4985E Seahorse (Shaded)
+5D725405 Ship & Anchor (Shaded)
+11071BA2 Sin Miedo (Shaded)
+499917F1 Siren (Shaded)
+8FD09FBE Skeleton Hand (Shaded)
+217152B4 Skull & Crossbones (Shaded)
+29EA2812 Skull & Crossbones (Shaded)
+092396E0 Snake (Shaded)
+92534A3C Snake (Shaded)
+A7BDC613 Sparkles (Shaded)
+3F365C26 Spider (Shaded)
+82B54BD4 Spider (Shaded)
+7E4E6756 Spider Web (Shaded)
+86488775 Stars (Shaded)
+3E49CB9B Swallow (Shaded)
+74470EC5 Sword (Shaded)
+5C0CEAFE Tiger (Shaded)
+DD56DBFA Tribal (Shaded)
+2A323994 Tribal Butterfly (Shaded)
+2D6D4FCC Twin Tigers (Shaded)
+D4507FD8 Vice (Shaded)
+1102753A Winged Skull (Shaded)
+A490DA55 Wolf (Shaded)
+444BC268 Wreath (Shaded)
+7D20EE66 Ship's Warning
+768488CF Si Dubitas, Impetum Fac
+A542E5E3 Si Vis Pacem, Para Bellum
+125E4A37 Significant Other
+2D1479A3 Significant Other
+1F3C29C6 Sitting Mermaid
+55F6C1FA Skeletal Cowboy
+1DA20708 Skewered Skulls
+13636EB5 Skull & Dagger
+4C031FE1 Skull Crescent Moon
+418A3D5D Skull Mandala
+90BF6DE5 Skull Spider
+AB43D35A Skull Stars
+C84D8134 Skull with Boned Wings
+16E7626D Skulls & Roses
+94586107 Skulls & Web
+F854F529 Sky Battle
+D9093AF3 Small Spider
+FDFA2C18 Smoking Floral
+332C06CE Smoking Revolver & Dice
+A868059D Snow Leopard
+094E8CA1 Soy Como Soy
+5FBF244F Spiked Heart
+5C15B969 Sprunk Head
+FC4A2A23 Stacked Skulls
+EB4066B3 Star Dance
+CFAAC22B Star Mandala
+5A59F5D0 Strength and Courage
+51825B06 Sunburst Mandala
+62712D77 Sunburst Pattern
+F07A91BE Swan Song
+371A0C42 Switchblade
+229A0EF7 Target This
+9737C966 Tarpin
+864F729F The Commander
+24988D7D The Final Reveal
+BEDCD90F The Hand of Luck
+90FB728B The Razor's Edge
+DC982951 This Too Shall Pass
+78D27E7B Three-Eyed Dog Pinup
+E610A955 Three-Eyed Dog Witch
+34F32B70 Tiered Mandala
+DA111EDC Tiger Butterfly
+A7470E81 Tiger Eating Snake
+8B7FC647 Till Death Do Us Part
+A516645A Together Forever
+F776A66C Together Forever
+C4FC08BF Tommy
+2EC820B7 Tomorrow
+7B31831F Tomorrow's Troubles
+5F9A46C5 Tomas
+151818ED Touching Hands
+CC7DBD8C Tough To Love
+E6CD04CD Trailing Ram Skull
+7ECF579F Trailing Reaper
+F71E3EA2 Trapped by Grief
+B232C401 Tribal
+EA4DD1A5 Tribal Metal
+888E462E Tribal Scythe
+E50E0DE3 True Until Death
+95FDD20A Trust Me
+072D35CC Twin Scorpions
+AB9EF338 Two Cranes
+6D38D6EB Two Flowers
+74ECFD11 Two-Faced Heart
+00875C50 Unlock My Heart
+887B2913 Unlucky in Love Patchwork
+02C0568E Unnatural Death Patchwork
+BC077D0C Vampiric Skull
+F9297892 Vanity
+B7001402 Vice Butterfly
+2FDFE664 Vice City Graphic
+CF1CBBCF Vice City Narcos Couple
+E7E644EC Vice City Outline
+4C5656C4 Vice Skull
+DAF5130D Vice Wreath
+5E207E49 Vida Loca
+B247EA02 Virtue & Vice
+6B442B6A Voyager Patchwork
+6E2C5813 Wanted
+803DEA88 Wasted
+630F688D Webbed Skull
+2001A770 Wild Child Patchwork
+B618DBD1 Wild Ride Patchwork
+3B903C98 Winged Demon
+CC1648A1 Winged Devil
+50F1A066 Winged Eyeball
+245B35BB Winged Heart
+7828990F Winged Leopard
+C62659DD Winged Skeletons
+F559FF05 Winged Skeletons
+468ECE47 Winged Tiger
+F1E7BB75 Wings
+26FBDECD Wings of Freedom
+5E9126DF Winter Butterfly
+5A9F2A16 Wishing Web
+8ED2DDD0 Within Us
+64DB3894 Wounded Snake
+50C622CA Yellow Fin Tuna
+A5CB7A04 
+EAE86823 
