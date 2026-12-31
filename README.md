@@ -20,26 +20,10 @@ Ever bought a tattoo and noticed later that another one was gone? The game remov
 3. Start the game and look at tattoos in any parlor.
  
 ## Icons (optional)
-Without icons you get the text only. The icons are the game's art, so they are not included, but you can make them from your own copy of the game.
- 
-There are no finished icons to copy out. The game builds each shop tile from pieces: `shop_swatches.zmt` in `data.rpf` says which background, print and ink colors belong to a tattoo, and the prints are in the texture stores (`.ttpf` files) in the `data` and `pack` folders. The small program in `icon_maker` puts them together the same way. It only reads your game files, uses no internet and comes as source code, so you can check what it does.
- 
-### From your game files
-1. Close the game.
-2. Install [Go](https://go.dev/dl/) 1.21 or newer (free).
-3. On this page click **Code**, then **Download ZIP**, and unpack it.
-4. Open the `icon_maker` folder, right-click an empty spot and choose **Open in Terminal**.
-5. Run this with your own two folders, the one of the game and the `scripts` folder of VISE:
- 
-```
-go run . -game "C:\path\to\the\game" -out "C:\path\to\scripts\tattoo_icons"
-```
- 
-You get two folders: `tattoo_icons` in color and `tattoo_icons_bw` in black and white. The mod finds them by itself. A few tattoos can't be found and show no icon. Please don't share the icons.
- 
-### By hand
+Without icons you get the text only. The icons are the game's art, so they are not included, but you can make them yourself.
+
 Make a folder `tattoo_icons` inside the `scripts` folder and put in a square PNG for each tattoo, for example a cropped screenshot of its shop tile. Name it after the tattoo: small letters, `_` for spaces, no apostrophes or dots. "Deathly Weapons" becomes `deathly_weapons.png`. If two tattoos have the same name, use the ID from `tattoo_names.txt`, for example `2F55FE3E.png`.
- 
+
 ## Settings
 Open `tattoo_overwrite.luau` in a text editor. Near the top:
 - `COLORS`: true for text in the game's menu colors, false for white
