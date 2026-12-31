@@ -20,7 +20,7 @@ What changed in each version is in the [patch notes](CHANGELOG.md).
 ## Compatibility
 | Mod | Game | VISE | Launcher | System | Result |
 |---|---|---|---|---|---|
-| 0.9.1 | 1.0.2.1 | 1.2.0 | Vodka 1.1.5 | Windows 11 | Loads and reads tattoos. Warnings at parlors and the other character taking the seat are not confirmed yet |
+| 0.9.1 | 1.0.2.1 | 1.2.0 | Vodka 1.1.5 | Windows 11 | Works, also when the other character takes the seat |
 
 Does it work on another system, launcher or version? Please [open an issue](https://github.com/stefvn-sys/tattoo-overwrite/issues) with these details and it gets added here.
  
