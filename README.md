@@ -51,7 +51,7 @@ Open `tattoo_overwrite.luau` in a text editor. Near the top:
 Delete `tattoo_overwrite.luau`, `tattoo_icons` and `tattoo_icons_bw` from the `scripts` folder.
  
 ## Good to know
-- I made this for myself and won't work on it any further, so there is no support.
+- I made this for myself. I may update it now and then, but there is no support.
 - An update of the game can break it.
 - The licence is GPL-3.0: you can change it and share your own version under the same licence.
 - The code was written with Claude, an AI by Anthropic.

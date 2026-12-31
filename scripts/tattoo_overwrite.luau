@@ -1,8 +1,10 @@
 --!nonstrict
--- Tattoo Overwrite 0.8.5 for VISE (game build 1.0.2.1, story mode)
+-- Tattoo Overwrite 0.9.1 for VISE (game build 1.0.2.1, story mode)
 -- Warns when a tattoo takes the place of one you already have.
 -- It only reads what characters wear. It changes nothing in the game or the save and does not block a purchase.
 --
+-- When it looks: right after a character has loaded or changed, all the time at a tattoo parlor, and every 10 seconds
+--   anywhere else. At a parlor it also reads the other main character close by, who may be the one to take the seat.
 -- Before you buy: the figure the studio shows lacks a tattoo you have. (Another figure than your own character is
 --   only found with VISE 1.0.0 or newer.)
 -- After you bought: your character has a new tattoo and an old one is gone.
@@ -12,6 +14,7 @@
 -- The list of tattoo slots comes from Nosee Ink (GPL-3.0), https://github.com/NoseeMods/nosee-ink
 -- The list of tattoo names comes from Kerosene, Copyright (c) 2026 ACDevkit and the Kerosene contributors (MIT),
 -- https://github.com/ACDevkit/Kerosene, by way of VISE, Copyright (c) 2026 letilav0 (MIT).
+-- The places of the parlors come from VISE.
 -- Which parlor sells what is read from the running game's own shop lists.
 
 -- true: the line in the colors of the game's menu; false: all white
@@ -23,9 +26,14 @@ local DARKER = 17 -- the pictures this many percent darker
 local DROP_SHADOW = 1 -- the shadow around them: 0 none, 1 fine, 2 twice as strong
 local INNER_SHADOW = 1 -- the shadow along their edges, inwards: 0 none, 1 fine, 2 twice as strong
 
-local CHECK_MS = 400 -- how often to look
+local PARLOR_MS = 400 -- how often to look at a parlor, or while a change isn't settled
+local AWAY_MS = 10000 -- how often to look anywhere else
+local LIGHT_MS = 1000 -- how often to check for a loading screen, another character or a parlor, without reading tattoos
+local ARRIVE, LEAVE = 50, 65 -- metres from a parlor: closer than the first is there, farther than the second is gone
+local VISIT_MS = 60000 -- away for less than this is still the same visit: a cutscene may play somewhere else
 local RADIUS = 12 -- metres around you to look for the studio's figure
 local SETTLE_MS = 15000 -- a change that stays this long counts when ownership can't be read
+local OTHER_SETTLE_MS = 60000 -- the same for the other character, whose ownership is less certain
 local STEADY_MS = 3000 -- the look must stay the same this long before it counts as yours
 local RETRY_MS = 3000 -- how often to look again for a slot that wasn't known
 local SHOW_MS = 8000 -- how long the message after a purchase stays
@@ -173,11 +181,35 @@ local SLOTS: { [number]: any } = {
   [0xFDE1C3B3] = "right stomach",
 }
 
+-- Where the parlors are, x and y.
+local PLACES = {
+  { 1798.3, 965.8 }, -- Black Spot Tattoo
+  { -2744.5, 4365.1 }, -- Blood Sugar Tattoo
+  { -749.7, 939.0 }, -- Cross My Heart
+  { -800.4, -297.7 }, -- Dominion Ink
+  { -385.0, 1841.5 }, -- Electric Fang Tattoo
+  { -6396.2, 3626.3 }, -- Freedom Tattoo
+  { -1372.0, 402.9 }, -- Hyper Ink
+  { -1185.0, 1129.7 }, -- Inkomplete Tattoo Co.
+  { -2555.4, -3450.1 }, -- Layin' Ink
+  { -2096.6, -5489.1 }, -- The Inked Mermaid
+  { -1054.0, 1393.8 }, -- Twa Ponya Tattoo
+  { -679.5, 470.7 }, -- two more that VISE lists only as "Tattoo Parlor"
+  { -9080.4, 4378.4 },
+}
+
+-- The models of the main characters. VISE's notes name two for each; the ones really played are added and remembered.
+local MAIN = {
+  ["0xFBF1DAE41545B75D"] = true, ["0xB7431D4F0C0A634F"] = true, -- Jason
+  ["0x6B13B6B43F959856"] = true, ["0xA6B910D64A400959"] = true, -- Lucia
+}
+
 local NONE = "0x0000000000000000"
 local call = vise.native.call
 
 local base = {} -- [model] = the tattoos that character really has: { [item] = slot }
-local pending = nil -- a change on the player that isn't final yet
+local pending = {} -- [model] = a change that isn't final yet
+local stale = {} -- [model] = true: read before this visit to a parlor, to be read again
 local notice = nil -- { lines, till }; without till: as long as it is true
 local logged = {}
 local slot_of = {} -- [item] = slot, only once it is known
@@ -1509,28 +1541,35 @@ local function warn_before(where, gained, lost)
     end
 end
 
-local function owned(item)
-    local ok, has = pcall(vise.wardrobe.has, item)
+local function owned(item, ped) -- ped: only for somebody else than the player
+    local ok, has
+    if ped then
+        ok, has = pcall(vise.wardrobe.has, item, ped)
+    else
+        ok, has = pcall(vise.wardrobe.has, item)
+    end
     if ok then
         return has -- true, false, or nil when it can't be read
     end
     return nil
 end
 
--- The player's own character. True while an unfinished change is a replacement.
-local function check_player(me, model, now)
-    local mine, all, known = tattoos(me)
+-- A main character: the player's own, or the other one (then other is true). True while an unfinished change is a
+-- replacement.
+local function check_person(ped, model, now, other)
+    local mine, all, known = tattoos(ped)
     if not mine then
         return false
     end
-    if not base[model] then
+    if not base[model] or stale[model] then
         -- Right after loading the game is still dressing the character: wait until the look stays the same.
         local look = table.concat(all, " ")
         local f = first[model]
-        if not f or f.look ~= look then
-            first[model] = { look = look, since = now }
+        if not f or f.look ~= look or now - f.seen > STEADY_MS then
+            first[model] = { look = look, since = now, seen = now }
             return false
         end
+        f.seen = now
         if now - f.since < STEADY_MS then
             return false
         end
@@ -1541,33 +1580,35 @@ local function check_player(me, model, now)
             end
             return false
         end
-        base[model] = mine
+        base[model], stale[model], first[model], pending[model] = mine, nil, nil, nil
         local list = missing(mine, {})
-        say(string.format("%d tattoos on this character (%d pieces, %d with a known slot)", #list, #all, known))
+        say(string.format("%d tattoos on %s character (%d pieces, %d with a known slot)", #list, if other then "the other" else "this", #all, known))
         return false
     end
     local gained, lost = missing(mine, base[model]), missing(base[model], mine)
     if #gained == 0 and #lost == 0 then
-        pending = nil
+        pending[model] = nil
         return false
     end
     local key = ids(gained) .. ">" .. ids(lost)
-    if not pending or pending.model ~= model or pending.key ~= key then
-        pending = { model = model, key = key, since = now }
+    local p = pending[model]
+    if not p or p.key ~= key then
+        pending[model] = { key = key, since = now }
         return false -- look a second time before believing it
     end
     local swap = is_swap(gained, lost)
-    local bought = #gained == 1 and owned(gained[1].item) == true
+    local whom = if other then ped else nil
+    local bought = #gained == 1 and owned(gained[1].item, whom) == true
     -- The old one still owned and the new one not: only being looked at, however long that takes.
-    local looking = swap and not bought and owned(lost[1].item) == true
-    if bought or (not looking and now - pending.since >= SETTLE_MS) then
-        base[model], pending = mine, nil
+    local looking = swap and not bought and owned(lost[1].item, whom) == true
+    if bought or (not looking and now - p.since >= (if other then OTHER_SETTLE_MS else SETTLE_MS)) then
+        base[model], pending[model] = mine, nil
         if swap then
             write("REPLACED", gained, lost)
             notice = { lines = lines("Removed", lost), items = items_of(lost), till = now + SHOW_MS }
         else
             local count = #missing(mine, {})
-            say(count .. " tattoos on this character now")
+            say(count .. " tattoos on " .. (if other then "the other" else "this") .. " character now")
             if #gained > 0 then
                 write("CHANGED", gained, lost)
             end
@@ -1575,15 +1616,15 @@ local function check_player(me, model, now)
         return false
     end
     if swap then
-        warn_before("your character", gained, lost)
+        warn_before(if other then "the other character" else "your character", gained, lost)
     end
     return swap
 end
 
--- Another figure with the player's model close by: the studio's preview. Needs VISE 1.0.0 or newer.
+-- Figures close by: another one with the player's model is the studio's preview, one with the other main character's model
+-- (only looked for at a parlor) is that character. Needs VISE 1.0.0 or newer.
 local pools = nil
-local function check_figures(me, model)
-    local mine = base[model]
+local function check_figures(me, model, now, near)
     if pools == nil then
         local ok, id = pcall(vise.native.resolve, "VISE::_POOL_SNAPSHOT_AT")
         pools = ok and id ~= nil
@@ -1591,29 +1632,44 @@ local function check_figures(me, model)
             say("this VISE can't list nearby figures (needs 1.0.0 or newer): warnings mostly come after a purchase")
         end
     end
-    if not pools or not mine or not next(mine) then
+    if not pools then
         return false
     end
+    local others = {} -- [model] = the figures with it
     local x, y, z = call("ENTITY::GET_ENTITY_COORDS", "h,b->v3", me, true)
     local count = call("VISE::_POOL_SNAPSHOT", "i32->i32", 0)
     for i = 0, math.min(count, 512) - 1 do
         local ped = call("VISE::_POOL_SNAPSHOT_AT", "i32,i32->h", 0, i)
-        if vise.native.handle_valid(ped) and ped ~= me and call("ENTITY::DOES_ENTITY_EXIST", "h->b", ped)
-            and call("ENTITY::GET_ENTITY_MODEL", "h->u64", ped) == model then
-            local px, py, pz = call("ENTITY::GET_ENTITY_COORDS", "h,b->v3", ped, true)
-            if (px - x) ^ 2 + (py - y) ^ 2 + (pz - z) ^ 2 <= RADIUS * RADIUS then
+        if vise.native.handle_valid(ped) and ped ~= me and call("ENTITY::DOES_ENTITY_EXIST", "h->b", ped) then
+            local its = call("ENTITY::GET_ENTITY_MODEL", "h->u64", ped)
+            if its == model or (near and MAIN[its]) then
+                local px, py, pz = call("ENTITY::GET_ENTITY_COORDS", "h,b->v3", ped, true)
+                if (px - x) ^ 2 + (py - y) ^ 2 + (pz - z) ^ 2 <= RADIUS * RADIUS then
+                    others[its] = others[its] or {}
+                    table.insert(others[its], ped)
+                end
+            end
+        end
+    end
+    local previewing = false
+    for its, peds in others do
+        if its ~= model and #peds == 1 then
+            previewing = check_person(peds[1], its, now, true) or previewing
+        elseif base[its] and not stale[its] and next(base[its]) then
+            for _, ped in peds do
                 local shown = tattoos(ped)
                 if shown then
-                    local gained, lost = missing(shown, mine), missing(mine, shown)
+                    local gained, lost = missing(shown, base[its]), missing(base[its], shown)
                     if is_swap(gained, lost) then
                         warn_before("the studio's figure", gained, lost)
-                        return true
+                        previewing = true
+                        break
                     end
                 end
             end
         end
     end
-    return false
+    return previewing
 end
 
 -- A black screen or a loading screen: nothing of the mod belongs there.
@@ -1625,54 +1681,159 @@ local function covered()
     ok, on = pcall(call, "CAMERA::IS_SCREEN_FADED_OUT", "->b")
     return ok and on == true, false
 end
+
+local visit_at = -1e9 -- when the player was last at a parlor
+local here = false -- at one now
+local last_model = nil
+local scan_at = -1e9 -- when to read tattoos again
 -- A save is being loaded: whatever was known about the characters may no longer be true.
 local function forget()
-    notice, pending = nil, nil
+    notice, pending, stale, first = nil, {}, {}, {}
+    here, visit_at, last_model, scan_at = false, -1e9, nil, -1e9
     if next(base) then
-        base, first = {}, {}
+        base = {}
         say("loading: the tattoos are read again")
     end
 end
 
+local function at_parlor(me)
+    local x, y = call("ENTITY::GET_ENTITY_COORDS", "h,b->v3", me, true)
+    local reach = if here then LEAVE else ARRIVE
+    for _, p in PLACES do
+        if (p[1] - x) ^ 2 + (p[2] - y) ^ 2 <= reach * reach then
+            return true
+        end
+    end
+    return false
+end
+
+pcall(function()
+    for _, model in vise.storage.get("models") or {} do
+        MAIN[model] = true
+    end
+end)
+local played = {}
+local function remember(model)
+    if played[model] then
+        return
+    end
+    played[model] = true
+    say("playing as model " .. model)
+    if not MAIN[model] then
+        MAIN[model] = true
+        pcall(function()
+            local list = vise.storage.get("models") or {}
+            table.insert(list, model)
+            vise.storage.set("models", list)
+        end)
+    end
+end
+
+-- The other main character took the seat, or the player switched.
+local function changed_character(model, visiting)
+    scan_at, notice = -1e9, nil
+    if not visiting then
+        base[model], first[model], pending[model] = nil, nil, nil
+    elseif base[model] then
+        -- In the seat a tattoo may be on show already, so what was read before counts, not what is worn now.
+        stale[model], first[model] = nil, nil
+        say("other character at the parlor: their tattoos are known")
+    else
+        say("other character at the parlor: their tattoos were not read before, so a tattoo already on show can be missed")
+    end
+end
+
 local checked_at = -1e9
+-- Returns how long to wait until the next time.
 local function check()
     local now = vise.perf.now_ms()
     local gap = now - checked_at
     checked_at = now
     local dark, loading = covered()
-    if loading or (gap > 4000 and gap < 1e8) then
+    if loading then
+        forget()
+    end
+    -- At a parlor a pause or a missing player can be the cutscene of the seat: only a loading screen counts there.
+    local visiting = now - visit_at < VISIT_MS + (if gap < 1e8 then gap else 0)
+    if gap > 4000 and gap < 1e8 and not visiting then
         forget()
     end
     if dark then
         notice = nil
-        return
+        return LIGHT_MS
     end
     if notice and notice.till and now > notice.till then
         notice = nil
     end
     local me = call("PLAYER::PLAYER_PED_ID", "->h")
     if not vise.native.handle_valid(me) or not call("ENTITY::DOES_ENTITY_EXIST", "h->b", me) then
-        forget()
-        return
+        if visiting then
+            notice = nil
+        else
+            forget()
+        end
+        return LIGHT_MS
     end
     local model = call("ENTITY::GET_ENTITY_MODEL", "h->u64", me)
-    local previewing = check_player(me, model, now) or check_figures(me, model)
+    remember(model)
+    local near = at_parlor(me)
+    if near ~= here then
+        say(if near then "at a tattoo parlor" else "left the tattoo parlor")
+    end
+    here = near
+    if last_model and model ~= last_model then
+        changed_character(model, visiting)
+    end
+    last_model = model
+    if near then
+        if not visiting then
+            -- What was read earlier may be out of date by now: read it again, before anything is tried on.
+            first, pending = {}, {}
+            for known in base do
+                stale[known] = true
+            end
+        end
+        visit_at = now
+    end
+    local settled = base[model] and not stale[model] and not next(pending)
+    if not near and settled and now < scan_at then
+        return LIGHT_MS
+    end
+    scan_at = now + AWAY_MS
+    if not near then
+        for known in pending do -- the other character is only followed at a parlor
+            if known ~= model then
+                pending[known] = nil
+            end
+        end
+    end
+    local previewing = check_person(me, model, now, false)
+    -- Always look at the figures too: the other character has to be read before taking the seat.
+    previewing = check_figures(me, model, now, near) or previewing
     if not previewing then
         if notice and not notice.till then
             notice = nil
         end
     end
+    if near or previewing or next(pending) then
+        scan_at = -1e9
+        return PARLOR_MS
+    end
+    return LIGHT_MS
 end
 
 vise.on_tick(function()
+    local rest = LIGHT_MS
     if not broken and vise.native.available() then
         local ok, why = pcall(check)
         if not ok then
             broken, notice = true, nil
             say("stopped until the next start: " .. tostring(why))
+        else
+            rest = why
         end
     end
-    vise.wait(CHECK_MS)
+    vise.wait(rest)
 end)
 
 -- The shop lists, once, after the first character could be read; then what each tattoo is, for the log.
@@ -2046,4 +2207,4 @@ vise.ui.on_hud(function()
     end
 end)
 
-say("0.8.5 loaded")
+say("0.9.1 loaded")
