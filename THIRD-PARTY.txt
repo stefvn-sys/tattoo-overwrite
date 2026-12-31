@@ -4,6 +4,8 @@ Tattoo Overwrite uses work of others:
   The list of tattoo slots.
 - Kerosene, github.com/ACDevkit/Kerosene, Copyright (c) 2026 ACDevkit and the Kerosene contributors, MIT
   The list of tattoo names, by way of VISE, Copyright (c) 2026 letilav0, MIT
+- VISE, github.com/letilav0/VISE, Copyright (c) 2026 letilav0, MIT
+  The places of the tattoo parlors.
 The MIT License, which applies to the parts marked MIT above:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

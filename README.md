@@ -8,11 +8,21 @@ Ever bought a tattoo and noticed later that another one was gone? The game remov
 - Shows `REMOVES <TATTOO>` at the bottom right while you look at a new tattoo, one line for each tattoo you would lose
 - Adds `OBTAINED FROM <PARLOR>` for tattoos that only certain parlors sell
 - Optional black and white icons of the tattoos you would lose
+- Looks closely only at tattoo parlors and after a character has loaded, elsewhere just every 10 seconds
 - Only reads what your character wears. It changes nothing in the game or your save, and it doesn't block a purchase
  
 ## What you need
 - Game build 1.0.2.1, story mode
-- [VISE](https://github.com/letilav0/VISE). Tested with VISE 1.2.0 and the Vodka launcher only
+- [VISE](https://github.com/letilav0/VISE)
+
+What changed in each version is in the [patch notes](CHANGELOG.md).
+
+## Compatibility
+| Mod | Game | VISE | Launcher | System | Result |
+|---|---|---|---|---|---|
+| 0.9.1 | 1.0.2.1 | 1.2.0 | Vodka 1.1.5 | Windows 11 | Loads and reads tattoos. Warnings at parlors and the other character taking the seat are not confirmed yet |
+
+Does it work on another system, launcher or version? Please [open an issue](https://github.com/stefvn-sys/tattoo-overwrite/issues) with these details and it gets added here.
  
 ## Install
 1. Close the game.
@@ -35,10 +45,10 @@ Open `tattoo_overwrite.luau` in a text editor. Near the top:
 Delete `tattoo_overwrite.luau`, `tattoo_icons` and `tattoo_icons_bw` from the `scripts` folder.
  
 ## Good to know
-- I made this for myself. I may update it now and then, but there is no support.
+- I made this for myself, but problems that are found get fixed in updates, made with Claude. Please [open an issue](https://github.com/stefvn-sys/tattoo-overwrite/issues), say what happened, and add the lines with `tattoo_overwrite` from `vise.log`. There is no promise of when.
 - An update of the game can break it.
 - The licence is GPL-3.0: you can change it and share your own version under the same licence.
-- The code was written with Claude, an AI by Anthropic.
+- The code is written and updated with Claude, an AI by Anthropic.
  
 Credits: Nosee Ink (GPL-3.0), Kerosene, VISE and vicerpf (MIT). Not affiliated with the makers of the game.
  
